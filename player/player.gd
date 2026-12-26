@@ -187,7 +187,7 @@ func _equip_fire_magic() -> void:
 	# Load and add fire effect as child
 	var fire_effect = preload("res://magic/fire_effect.tscn").instantiate()
 	fire_magic.add_child(fire_effect)
-	fire_effect.emitting = false  # Don't emit until casting
+#	fire_effect.emitting = false  # Don't emit until casting
 
 	# Equip to right hand
 	hands.equip_to_right_hand(fire_magic)

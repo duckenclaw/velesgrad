@@ -55,6 +55,7 @@ fov = 90.0
 
 [node name="InteractRayCast" type="RayCast3D" parent="CameraPivot/Camera3D" unique_id=1486884547]
 target_position = Vector3(0, 0, -3)
+debug_shape_thickness = 1
 
 [node name="Hands" type="Node3D" parent="CameraPivot" unique_id=972826378]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, -0.75)
